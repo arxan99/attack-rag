@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attack-rag"
+version = "0.1.0"
+description = "Retrieval over MITRE ATT&CK with measured accuracy, an MCP server for AI agents, and LLM answers"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Aryan Singh" }]
+dependencies = ["numpy>=1.26", "rank-bm25>=0.2.2", "mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers>=3.0"]
+llm = ["anthropic>=0.40", "openai>=1.50"]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "ruff>=0.5"]
+
+[tool.setuptools]
+packages = ["attack_rag"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

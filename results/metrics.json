@@ -1,0 +1,77 @@
+{
+  "techniques": 706,
+  "procedures": 17636,
+  "queries": 3000,
+  "distinct_techniques_in_queries": 424,
+  "bm25": {
+    "recall@1": 0.2433,
+    "recall@5": 0.4637,
+    "recall@10": 0.564,
+    "family_recall@5": 0.582,
+    "mrr@10": 0.3381,
+    "macro_recall@5": 0.5445
+  },
+  "dense": {
+    "recall@1": 0.3033,
+    "recall@5": 0.5633,
+    "recall@10": 0.6787,
+    "family_recall@5": 0.666,
+    "mrr@10": 0.4142,
+    "macro_recall@5": 0.6378
+  },
+  "hybrid": {
+    "recall@1": 0.3207,
+    "recall@5": 0.6077,
+    "recall@10": 0.7187,
+    "family_recall@5": 0.6993,
+    "mrr@10": 0.4397,
+    "macro_recall@5": 0.6645
+  },
+  "examples": [
+    {
+      "query": "The adversary can shutdown a compromised host through execution of `ExitWindowsEx` with the `EXW_SHUTDOWN` flag.",
+      "gold": "T1529",
+      "hybrid_top3": [
+        "T1529",
+        "T1564.006",
+        "T1611"
+      ]
+    },
+    {
+      "query": "The adversary has relied upon users clicking on a malicious link delivered through phishing.",
+      "gold": "T1204.001",
+      "hybrid_top3": [
+        "T1204.001",
+        "T1608.005",
+        "T1598.003"
+      ]
+    },
+    {
+      "query": "The adversary has configured malicious payloads to reflectively load using the macOS `NSCreateObjectFileImageFromMemory` API. The adversary has also reflectively loaded .NET DLLs to bypass disk-based detection.",
+      "gold": "T1620",
+      "hybrid_top3": [
+        "T1574.001",
+        "T1620",
+        "T1129"
+      ]
+    },
+    {
+      "query": "The adversary abuses a legitimate and signed Microsoft executable to launch a malicious DLL.",
+      "gold": "T1574.001",
+      "hybrid_top3": [
+        "T1216",
+        "T1218.007",
+        "T1218"
+      ]
+    },
+    {
+      "query": "The adversary actors have used a modified version of Mimikatz called Wrapikatz to dump credentials. They have also dumped credentials from domain controllers.",
+      "gold": "T1003.001",
+      "hybrid_top3": [
+        "T1003.006",
+        "T1003.004",
+        "T1003"
+      ]
+    }
+  ]
+}
